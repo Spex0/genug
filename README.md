@@ -26,12 +26,17 @@ service. “Clear storage” in App info opens Genug instead of wiping its setti
 
 ## Install
 
-Get the APK from [Releases](https://github.com/Spex0/genug/releases). The easiest way is
-[Obtainium](https://github.com/ImranR98/Obtainium): add this repo's URL and updates arrive on their own.
-Installed through an app store like that, Play Protect doesn't block the install, and (on Android 13 and 14)
-the accessibility service can be turned on without extra steps.
+**Recommended: F-Droid repo.** In [F-Droid](https://f-droid.org), Droid-ify or Neo Store, open this link on your phone:
 
-If you download the APK directly (browser, messenger, file manager):
+https://spex0.github.io/fdroid/repo?fingerprint=F79053E7C2588CA89095D7C6498CD50479749B43887D6FA7D8F3309B7583D19C
+
+(or add `https://spex0.github.io/fdroid/repo` under Settings → Repositories, see
+[Spex0/fdroid](https://github.com/Spex0/fdroid)). Then install Genug from there. Installed through an app store,
+Play Protect doesn't block the install, the accessibility service can be turned on without the
+“Restricted setting” detour (tested on Android 14), and updates arrive like for any other F-Droid app.
+
+**Other ways:** the APK is on [Releases](https://github.com/Spex0/genug/releases), also usable with
+[Obtainium](https://github.com/ImranR98/Obtainium). If you download the APK directly (browser, messenger, file manager):
 - **Play Protect blocks it with no “Install anyway” button:** Play Store → profile icon → Play Protect → ⚙️ →
   turn off “Scan apps with Play Protect”, install Genug, then turn scanning back on.
 - **The accessibility switch is greyed out (“Restricted setting”):** App info for Genug → ⋮ →
