@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Genug</string>
+    <string name="service_desc">Genug looks only inside Snapchat to see whether Spotlight or Stories are open, and then sends you to the camera. No other app is read. Genug goes online only to download public detection rules from GitHub; no data is sent.</string>
+</resources>

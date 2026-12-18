@@ -1,0 +1,9 @@
+<resources>
+    <item type="id" name="spotlight_container" />
+    <item type="id" name="favorite" />
+    <item type="id" name="ngs_camera_icon_container" />
+    <item type="id" name="ngs_chat_icon_container" />
+    <item type="id" name="ngs_stories_icon_container" />
+    <item type="id" name="ngs_spotlight_icon_container" />
+    <item type="id" name="chat_spotlight_preview" />
+</resources>

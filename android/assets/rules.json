@@ -1,0 +1,13 @@
+{
+  "spotlight_ids": ["spotlight_container"],
+  "discover_like_ids": ["favorite"],
+  "stories_title_strings": ["plus_default_tab_stories_title"],
+  "stories_title_texts": ["Stories"],
+  "creator_title_ids": ["chrome_title"],
+  "creator_action_ids": [
+    "context_vertical_actions/context_vertical_action_favorite",
+    "context_chrome_header/chrome_subscribe_button"
+  ],
+  "camera_tab_ids": ["ngs_camera_icon_container", "ngs_camera_icon", "ngs_camera_tab", "camera_tab"],
+  "camera_labels": ["Kamera", "Camera"]
+}

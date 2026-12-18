@@ -1,0 +1,9 @@
+# Signing key: never publish (whoever has it can sign updates that install over Genug).
+*.keystore
+*.jks
+test/fakesnap/t.ks
+# Build output
+android/build/
+test/fakesnap/b/
+*.apk
+*.idsig
